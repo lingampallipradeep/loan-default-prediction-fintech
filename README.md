@@ -29,3 +29,14 @@ loan characteristics, and repayment status.
 - Confusion Matrix
 
 ## Project Structure
+loan-default-prediction-fintech/
+- data/
+- notebooks/
+- models/
+- reports/
+- README.md
+
+## Future Enhancements
+- Deep Learning models for credit risk
+- Real-time loan scoring API
+- Integration with FinTech lending platforms
